@@ -1,0 +1,43 @@
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/TrainAPI/BookingService/viewBookingList
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer j-HcHR7b58I1Vraf46q6FJjHNoXxWafpdt0MG9S5Dxw
+				Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/xml
+Content-Length: 722
+Date: Mon, 11 Aug 2025 12:04:08 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+<bookings>
+  <booking>
+    <arrivalCity>Coimbatore</arrivalCity>
+    <bookingDate>23/11/2021</bookingDate>
+    <bookingId>1001</bookingId>
+    <departCity>Chennai</departCity>
+    <passengerCount>1</passengerCount>
+    <passengerName>Rakesh</passengerName>
+    <ticketType>GENERAL</ticketType>
+    <trainClass>SLEEPER</trainClass>
+    <trainName>Chennai Express</trainName>
+  </booking>
+  <booking>
+    <arrivalCity>Madurai</arrivalCity>
+    <bookingDate>24/12/2021</bookingDate>
+    <bookingId>3101</bookingId>
+    <departCity>Chennai</departCity>
+    <passengerCount>1</passengerCount>
+    <passengerName>Priya</passengerName>
+    <ticketType>GENERAL</ticketType>
+    <trainClass>THIRDAC</trainClass>
+    <trainName>Madurai Express</trainName>
+  </booking>
+</bookings>

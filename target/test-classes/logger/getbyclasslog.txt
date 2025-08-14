@@ -1,0 +1,30 @@
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/TrainAPI/BookingService/viewBookingByClass?trainClass=SLEEPER
+Proxy:			<none>
+Request params:	<none>
+Query params:	trainClass=SLEEPER
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=Bearer j-HcHR7b58I1Vraf46q6FJjHNoXxWafpdt0MG9S5Dxw
+				Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/xml
+Content-Length: 380
+Date: Mon, 11 Aug 2025 12:04:10 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+<booking>
+  <arrivalCity>Coimbatore</arrivalCity>
+  <bookingDate>23/11/2021</bookingDate>
+  <bookingId>1001</bookingId>
+  <departCity>Chennai</departCity>
+  <passengerCount>1</passengerCount>
+  <passengerName>Rakesh</passengerName>
+  <ticketType>GENERAL</ticketType>
+  <trainClass>SLEEPER</trainClass>
+  <trainName>Chennai Express</trainName>
+</booking>

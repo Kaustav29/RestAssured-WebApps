@@ -1,0 +1,23 @@
+Request method:	POST
+Request URI:	https://webapps.tekstac.com/OAuthRestApi/webapi/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	username=user1
+				password=pass123
+Path params:	<none>
+Headers:		Accept=application/json
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 38
+Date: Mon, 11 Aug 2025 12:04:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+{
+    "auth_code": "HtHXg5CnpGBlEOVgVI3CNA"
+}
